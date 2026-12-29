@@ -10,13 +10,13 @@ export const WEB_LINKS = {
   GITHUB_HOME: 'https://github.com/Nebula-Hash',
 
   // 项目 Github 主页
-  GITHUB: 'https://github.com/Nebula-Hash/art-admin',
+  GITHUB: 'https://github.com/Nebula-Hash/nebula-admin',
 
   // 个人博客
   BLOG: 'https://admin-view.nebula-hash.com',
 
   // 项目社区
-  COMMUNITY: 'https://github.com/Nebula-Hash/art-admin',
+  COMMUNITY: 'https://github.com/Nebula-Hash/nebula-admin',
 
   // 个人 Bilibili 主页
   BILIBILI: 'https://www.bilibili.com/',

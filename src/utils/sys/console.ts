@@ -2,7 +2,7 @@
 const asciiArt = `
 \x1b[32m欢迎使用 Nebula Admin！
 \x1b[0m
-\x1b[33mGitHub: https://github.com/Nebula-Hash/art-admin
+\x1b[33mGitHub: https://github.com/Nebula-Hash/nebula-admin
 \x1b[0m
 \x1b[31m技术支持 微信：R19330685194，和开发者一起交流～
 \x1b[0m
